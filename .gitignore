@@ -1,0 +1,21 @@
+# Go
+bin/
+build/
+dist/
+vendor/
+coverage.out
+*.test
+
+# Modules/Workspace
+go.work
+go.work.sum
+
+# Env/Logs/IDE
+.env
+.env.*
+*.log
+.DS_Store
+.idea/
+.vscode/
+.fleet/
+
